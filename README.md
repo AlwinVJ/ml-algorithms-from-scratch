@@ -30,8 +30,10 @@ ml-algorithms-from-scratch/
 │   │
 │   └── unsupervised/
 │       └── kmeans.py
+|
 ├── evaluation_metrics_notes/
-    ├── linear_regression_evaluation_metrics
+    ├── linear_regression_evaluation_metrics.md
+│
 │
 ├── README.md
 └── requirements.txt
