@@ -1,4 +1,4 @@
-name: lr-from-scratch
+name: ml-algorithms-from-scratch
 
 channels:
   - conda-forge
